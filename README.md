@@ -1,66 +1,153 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# SkillTrack
 
-## About Laravel
+**See where a student stands, where their grades are heading, and what to study next.**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+An academic dashboard for students and educators, with a grade forecasting service behind it.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+![Laravel](https://img.shields.io/badge/Laravel_11-FF2D20?logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)
+![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?logo=inertia&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<img src="docs/images/tour.gif" alt="Tour of SkillTrack: KPI dashboard, KPI selection, grade forecast, recommendation and educator view" width="850">
 
-## Learning Laravel
+</div>
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+I designed and built SkillTrack on my own, from wireframes to working app, during my summer 2024 internship at **CRMN Sousse** (Full Stack & Data Developer).
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## The student's side
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 1. Choose what to measure
 
-## Laravel Sponsors
+Each student picks the KPIs that matter to them, course by course: success rate, progress, satisfaction, participation, late submissions and more.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+<img src="docs/images/kpis.png" alt="KPI selection page with a checklist of indicators for the AI course" width="750">
 
-### Premium Partners
+### 2. Read it at a glance
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+The dashboard turns those choices into charts and lists the upcoming exams, assignments and projects.
 
-## Contributing
+<img src="docs/images/dashboard.png" alt="Student dashboard with six KPI charts" width="750">
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 3. See what comes next
 
-## Code of Conduct
+Pick a course, and SkillTrack forecasts the next five grades from the student's own history.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+<img src="docs/images/prediction.png" alt="Line chart of past grades followed by the forecast for the next five exams" width="750">
 
-## Security Vulnerabilities
+### 4. Get a direction
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+SkillTrack compares the forecasts across all courses and recommends the path with the strongest outlook. From the same page, students can ask for a catch-up course.
 
-## License
+<img src="docs/images/recommendation.png" alt="Recommendation page suggesting a study path in AI" width="750">
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## The educator's side
+
+Educators pick a course and see their active students, each with a level from *Poor* to *Very Good* based on their average grade. They also see how satisfied students are with the course, and accept or decline catch-up requests. Students are notified of the answer on their dashboard.
+
+<img src="docs/images/educator.png" alt="Educator view with student cards, performance levels and course satisfaction" width="750">
+
+## From wireframe to working app
+
+| My wireframe | The final page |
+|:---:|:---:|
+| <img src="docs/images/wireframe-dashboard.png" alt="Wireframe of the student dashboard" width="400"> | <img src="docs/images/dashboard.png" alt="Final student dashboard" width="400"> |
+| <img src="docs/images/wireframe-educator.png" alt="Wireframe of the educator page" width="400"> | <img src="docs/images/educator.png" alt="Final educator page" width="400"> |
+
+## How it works
+
+```mermaid
+flowchart LR
+    U([Student or educator]) --> R[React pages]
+    R <-->|Inertia| L[Laravel app]
+    L <--> D[(MySQL)]
+    R -->|grade history| F[Flask forecasting service]
+    L -->|grade history per course| F
+    F -->|next 5 grades| R
+    F -->|next 5 grades| L
+```
+
+**Forecasting.** The Flask service exposes one endpoint, `POST /predict`. It takes a student's dated grades for a course, fits an ARIMA(1,1,0) model on them, and returns the next five values with 95% confidence intervals.
+
+**Recommending.** Laravel requests a forecast for every course the student has grades in, averages each one, and recommends the course with the highest average.
+
+**Why two services?** Python has the time-series tools, and Laravel handles accounts, data and pages. Keeping them apart means the model can change without touching the web app.
+
+## Run it locally
+
+You need PHP 8.2+, Composer, Node.js, Python 3 and MySQL.
+
+**1. Install**
+
+```bash
+git clone https://github.com/SkanderJaouadi/SkillTrack.git
+cd SkillTrack
+composer install
+npm install
+pip install flask flask-cors pandas statsmodels
+cp .env.example .env
+php artisan key:generate
+```
+
+**2. Create the database**
+
+Create an empty MySQL database named `skilltrack`, check the `DB_*` values in `.env`, then run:
+
+```bash
+php artisan migrate --path=database/migrations/2024_08_05_124210_create_etudiants_table.php --path=database/migrations/2024_08_17_154712_create_educators_table.php
+php artisan migrate
+```
+
+**3. Start it**, with one terminal for each command
+
+```bash
+php artisan serve
+npm run dev
+python server_python/App.py
+```
+
+Open <http://localhost:8000>.
+
+<details>
+<summary><b>Add demo data and accounts</b></summary>
+
+<br>
+
+Run the seeders. The first one runs three times to create 15 students.
+
+```bash
+php artisan db:seed --class=EtudiantsSeeder
+php artisan db:seed --class=EtudiantsSeeder
+php artisan db:seed --class=EtudiantsSeeder
+php artisan db:seed --class=CoursSeeder
+php artisan db:seed --class=EducatorsSeeder
+php artisan db:seed --class=KPIsSeeder
+php artisan db:seed --class=CourDetailsSeeder
+php artisan db:seed --class=InscriptionsSeeder
+php artisan db:seed --class=AbsencesSeeder
+php artisan db:seed --class=EvaluationsSeeder
+php artisan db:seed --class=PerformancesSeeder
+```
+
+Then open `php artisan tinker` and paste this to create two accounts and 12 weeks of grades:
+
+```php
+use App\Models\User;
+User::create(['name' => 'Demo Student', 'email' => 'student@demo.test', 'password' => 'skilltrack-demo', 'role' => 'Etudiant', 'etudiant_id' => 1]);
+User::create(['name' => 'Demo Educator', 'email' => 'educator@demo.test', 'password' => 'skilltrack-demo', 'role' => 'Enseignant', 'educator_id' => 1]);
+$row = (array) DB::table('cour_details')->first();
+foreach (range(1, 6) as $course) foreach (range(12, 1) as $week) DB::table('cour_details')->insert(['id' => null, 'etudiant_id' => 1, 'cour_id' => $course, 'grade' => rand(100, 180) / 10, 'created_at' => now()->subWeeks($week)] + $row);
+```
+
+</details>
+
+## Author
+
+**Skander Jaouadi**, Computer Systems Engineering graduate (ISSAT Sousse), focused on AI and machine learning.
+[GitHub](https://github.com/SkanderJaouadi)
+
+<sub>The students shown in the screenshots are generated demo data.</sub>
